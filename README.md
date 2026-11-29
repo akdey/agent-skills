@@ -8,7 +8,7 @@ This suite bootstraps any new project with consistent folder topology, vertical 
 
 ## Quick Setup (All Skills at Once)
 
-Run this inside any new or existing project directory to install all 9 skills into `.agents/skills/`:
+Run this inside any new or existing project directory to install all 10 skills into `.agents/skills/`:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/akdey/agent-skills/main/setup.sh | bash
@@ -41,6 +41,7 @@ If you already cloned this repo locally:
 | `ai-guards-and-guardrails` | PII sanitization, local-first AI fallbacks, formula-injection guards, `asyncio.Lock()`, CORS/upload hardening |
 | `editorial-creator-footer` | `‹App Name› • Engineered by AMIT KUMAR DEY` footer for React UI, transactional emails, and `README.md` |
 | `mailbrix-email-service` | Self-hosted Mailbrix / Mailbridge HTTP-to-SMTP relay (`POST /send`, HMAC-SHA256 signing, async `httpx`, mocked tests) |
+| `legal-seo-and-verification` | App-specific Privacy & Terms (backend static HTML + frontend routes, user review gate), Google verification, `robots.txt` & `sitemap.xml` |
 
 ---
 
@@ -56,6 +57,7 @@ agent-skills/
     ├── editorial-creator-footer/SKILL.md
     ├── fastapi-react-architecture/SKILL.md
     ├── graphify-and-doc-sync/SKILL.md
+    ├── legal-seo-and-verification/SKILL.md
     ├── mailbrix-email-service/SKILL.md
     ├── project-folder-structure/SKILL.md
     ├── project-kickstart/SKILL.md
