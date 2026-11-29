@@ -63,5 +63,3 @@ agent-skills/
 ```
 
 ---
-
-agent-skills • Engineered by [AMIT KUMAR DEY](https://portfolio.akdey.vercel.app/)
