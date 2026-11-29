@@ -2,7 +2,7 @@
 
 > **Personal Engineering Playbook** — These skills are built specifically for **Amit Kumar Dey's** personal taste, architectural standards, and preferred way of working. They are intentionally opinionated and tailored to my own stack and workflow rather than a generic one-size-fits-all template.
 
-Distilled from **Grip**, **Molat**, **Mailbridge (Mailbrix)**, and **Alpha Smoke Recon**, this suite bootstraps any new project with consistent folder topology, vertical feature-slice architecture, single-source anti-vibe UI tokens, responsive PWA craft, `graphify` + living docs, AI guardrails, creator attribution, and Mailbrix email integration.
+This suite bootstraps any new project with consistent folder topology, vertical feature-slice architecture, single-source anti-vibe UI tokens, responsive PWA craft, `graphify` + living docs, AI guardrails, creator attribution, and Mailbrix email integration.
 
 ---
 
